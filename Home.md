@@ -26,9 +26,9 @@ In addition to fitting real spectra, there is a simulate_spectrum function, whic
 *  [Edit Fit Parameters File](Edit-Fit-Parameters-File)
 *  [Fit Dataset](Fit-Dataset)
 
-**[Examples](https://github.com/eadkins333/MATS/tree/master/MATS/Examples)**
+**[Examples](https://github.com/usnistgov/MATS/tree/master/MATS/Examples)**
 
-**[Sample Line lists](https://github.com/eadkins333/MATS/tree/master/MATS/Linelists)**
+**[Sample Line lists](https://github.com/usnistgov/MATS/tree/master/MATS/Linelists)**
 
 
 
